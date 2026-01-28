@@ -1,0 +1,27 @@
+# Ambiente virtual
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# FastAPI / Uvicorn
+*.pid
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# SQLite (se estiver usando)
+*.sqlite3
